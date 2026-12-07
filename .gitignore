@@ -1,0 +1,17 @@
+# Python 虛擬環境與快取
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit 私密金鑰（絕對不可上傳至 GitHub）
+.streamlit/secrets.toml
+*.env
+.env*
+
+# 編輯器與系統暫存檔
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
